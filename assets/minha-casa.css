@@ -11,3 +11,9 @@
 .placed-object,.placed-object *{-webkit-user-select:none!important;user-select:none!important;-webkit-touch-callout:none!important;-webkit-tap-highlight-color:transparent;}
 .placed-object{touch-action:none;cursor:grab;-webkit-user-drag:none;}
 .placed-object:active{cursor:grabbing;}
+
+/* Escala maior para que os móveis tenham proporção visual adequada à área da casa. */
+.placed-object{width:clamp(104px,11vw,148px);height:clamp(104px,11vw,148px);border-radius:22px;}
+.placed-object .object-emoji{font-size:clamp(72px,7.5vw,104px);line-height:1;}
+.placed-object .object-label{bottom:-10px;font-size:11px;padding:5px 10px;}
+@media(max-width:760px){.placed-object{width:96px;height:96px;border-radius:20px;}.placed-object .object-emoji{font-size:72px;}.placed-object .object-label{font-size:10px;bottom:-9px;}}
