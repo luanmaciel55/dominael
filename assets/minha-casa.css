@@ -6,3 +6,8 @@
 .scene.yard .floor{left:0;right:0;bottom:0;height:66%;background:repeating-linear-gradient(155deg,transparent 0 22px,#ffffff12 23px 25px),repeating-linear-gradient(15deg,#83b968 0 34px,#78ad5e 35px 68px);transform:none;box-shadow:inset 0 12px 25px #345d2b35;z-index:-1}
 .scene.yard .window,.scene.yard .wall-art,.scene.yard .baseboard,.scene.yard .scene-light{display:none}
 .scene.yard .empty-hint{color:#315c35;background:#ffffffd9}
+
+/* Evita o menu de seleção/cópia do Safari ao tocar e arrastar móveis. */
+.placed-object,.placed-object *{-webkit-user-select:none!important;user-select:none!important;-webkit-touch-callout:none!important;-webkit-tap-highlight-color:transparent;}
+.placed-object{touch-action:none;cursor:grab;-webkit-user-drag:none;}
+.placed-object:active{cursor:grabbing;}
